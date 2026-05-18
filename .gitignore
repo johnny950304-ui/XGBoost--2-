@@ -1,0 +1,17 @@
+# Ignore massive raw dataset
+creditcard.csv
+
+# Ignore local background service logs
+*.log
+serveo_err.log
+app_err.log
+
+# Ignore Python caches and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Ignore temp helper scripts
+extract.ps1
